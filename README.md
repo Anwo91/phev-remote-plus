@@ -178,7 +178,8 @@ The main goal: **a connection that just works.**
   ("Preheat"), and long-press app shortcuts (preheat, stop, flash lights, refresh).
 - **Swipe between tabs** — swipe left or right to move between Car, Plan, History, Health and Settings. On History and
   Health the swipe goes through their own tabs on top first (Trips, Activity, Charging; Overview to Tools), then on to
-  the next tab. Things you drag sideways (the 12 V graph, the 3D car) still turn and slide as before.
+  the next tab. Things you drag sideways (the 12 V graph, the 3D car) still turn and slide as before. Tap the tab
+  you are on (at the bottom, or on top in History and Health) to go back to the top of it.
 - **Find my car** — flash the headlights.
 - **Alerts** — charging complete (or charged to your limit), charging stopped early (power cut, loose cable; not when
   you unplug or switch the car on), cabin ready, climate stopped by the car, car left unlocked, door left open, lights

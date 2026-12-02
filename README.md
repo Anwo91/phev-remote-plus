@@ -219,7 +219,10 @@ The main goal: **a connection that just works.**
     cell difference, charge counters;
   - **dashboard** (from the OBD overview, or the Dashboard shortcut on the Home car card): speed and engine dials, a
     battery power meter (charging ↔ using; its decoding was measured on a real car and is still checked against the
-    battery's stored charge while driving), the drive battery, temperatures (coolant, intake, outside, cabin,
+    battery's stored charge while driving), a power-flow card (where the power goes between the engine, the wheels, the
+    drive battery and the heater, A/C and 12 V, and whether the car drives electric, as a series or parallel hybrid or
+    with the engine on at a standstill), fuel use now (L/100 km, or L/h standing) and this trip so far (litres, L/100 km,
+    km, battery kWh, electric share), the drive battery, temperatures (coolant, intake, outside, cabin,
     warmest/coldest battery module), fuel, 12 V, engine load, throttle, motor speeds and odometer. Live while an adapter
     answers (this phone's, or the car hub's lent one); otherwise the last values seen on this phone, greyed. The
     screen stays on while it is open. While it is open, speed and battery power are asked for every round (engine

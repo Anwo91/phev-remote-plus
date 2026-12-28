@@ -224,7 +224,10 @@ The main goal: **a connection that just works.**
     with the engine on at a standstill), fuel use now (L/100 km, or L/h standing) and this trip so far (litres, L/100 km,
     km, battery kWh, electric share), the drive battery, temperatures (coolant, intake, outside, cabin,
     warmest/coldest battery module), fuel, 12 V, engine load, throttle, motor speeds and odometer. Live while an adapter
-    answers (this phone's, or the car hub's lent one); otherwise the last values seen on this phone, greyed. The
+    answers (this phone's, or the car hub's lent one); otherwise the last values seen on this phone, greyed. Every dial
+    is a round instrument with a printed scale and a needle. Ten ready-made layouts are a tap away (Standard, Classic,
+    Classic+, Simple, Economy, Battery, Engine, Temperatures, Charging, Electric motors), and the owner's own stays under
+    Custom. Held sideways the dashboard fills the screen without scrolling ("Keep landscape" holds it there). The
     screen stays on while it is open. While it is open, speed and battery power are asked for every round (engine
     speed too while the engine runs), engine and motor speeds take turns about every 2 s, and the rest less often;
     through the car hub each new round is sent the moment it is read. Engine load and throttle read 0 while the
